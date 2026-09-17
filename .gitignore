@@ -1,0 +1,7 @@
+# Order text is SEBI's and is not redistributed (same policy as indic-reg-bench).
+data/raw/
+data/processed/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/

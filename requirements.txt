@@ -1,0 +1,5 @@
+# Runtime. Training/serving deps get pinned when that code exists and runs green.
+indic-reg-bench @ git+https://github.com/siddharthgaur1/indic-reg-bench@1e9802d18391ea838c82ffe7823a3041c507929c
+beautifulsoup4==4.15.0
+pdfplumber==0.11.10
+requests==2.34.0
