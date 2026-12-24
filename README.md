@@ -23,7 +23,7 @@ All metrics: [synthetic](eval/results/synthetic/RESULTS.md), [real](eval/results
 - **What it learned:** the output format (119 of 120 synthetic answers in the asked-for shape, against 0 of 120 untuned) and telling the charging section from the sections that merely confer the power to penalise.
 - **What it did not learn:** penalty tables whose columns PDF extraction has scrambled into an unseen order (0.13, no better than untuned; two worked examples reach 0.39).
 - **Few-shot results depend on the examples.** They are the first two training orders, chosen before seeing any result and not tuned.
-- The answer reader was made more lenient after the first scoring, because the untuned model's bare lists were being counted as wrong. That raised only the untuned rows.
+- The answer reader was made more lenient after the first scoring, because the untuned model's bare lists were being counted as wrong. On the synthetic orders that changed only the untuned rows.
 - Seconds per order are in the result files. They are approximate, since other jobs shared the machine.
 
 One training seed, one model size. No frontier API was compared: that needs a key.
