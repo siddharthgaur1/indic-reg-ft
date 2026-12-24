@@ -30,7 +30,10 @@ HUMAN = "human"
 INSTRUCTIONS = {
     "t1_extraction": "Extract every noticee with their penalty in rupees and charging section, the violated "
                      "provisions, the penalty type and the total penalty from this SEBI adjudication order. "
-                     "Answer with JSON only.",
+                     "Answer with JSON only: "
+                     '{"noticees": [{"name": str, "penalty_inr": int or null, "charging_section": str or null}], '
+                     '"violated_provisions": [str], "penalty_type": "monetary" or "none" or "debarment" or "warning" '
+                     'or "other", "total_penalty_inr": int}. One noticees entry per (noticee, penalty, section).',
     "t2_charging_section": "Which charging section of the SEBI Act does this SEBI adjudication order proceed under?",
     "t3_numeric": "Answer the question about this SEBI adjudication order with a single integer amount in "
                   "rupees or an ISO date.",

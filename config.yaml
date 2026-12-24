@@ -1,9 +1,12 @@
-base_model: Qwen/Qwen2.5-1.5B-Instruct   # fallback: microsoft/Phi-3-mini-4k-instruct
+# GPU run: QLoRA on a 16 GB card. Not run yet, see README "Status".
+base_model: Qwen/Qwen2.5-1.5B-Instruct
+revision: main
 seed: 42
 
 lora:
   r: 16
   alpha: 32
+  dropout: 0.05
   target_modules: [q_proj, v_proj]
   load_in_4bit: true
 
@@ -13,8 +16,6 @@ training:
   per_device_train_batch_size: 4
   gradient_accumulation_steps: 4
   warmup_ratio: 0.03
-  lr_scheduler_type: cosine
-  fp16: true            # bf16 on A100
   max_seq_length: 1024
 
 data:

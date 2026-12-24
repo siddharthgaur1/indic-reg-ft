@@ -1,6 +1,6 @@
 """FastAPI inference endpoint: pydantic-validated /predict and /health.
 
-Not implemented: blocked on gold labels (see README "Status").
+Not implemented: no model here is worth serving yet (see README "Status").
 """
 
-raise SystemExit("not implemented - blocked on gold labels")
+raise SystemExit("not implemented - see README Status")
