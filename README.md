@@ -24,6 +24,7 @@ All metrics: [synthetic](eval/results/synthetic/RESULTS.md), [real](eval/results
 - **What it did not learn:** penalty tables whose columns PDF extraction has scrambled into an unseen order (0.13, no better than untuned; two worked examples reach 0.39).
 - **Few-shot results depend on the examples.** They are the first two training orders, chosen before seeing any result and not tuned.
 - The answer reader was made more lenient after the first scoring, because the untuned model's bare lists were being counted as wrong. On the synthetic orders that changed only the untuned rows.
+- One test phrase, "Reliance was placed on an earlier order", makes the untuned model list a noticee called Reliance (31 of 120 answers, against 6 fine-tuned). Dropping those rows changes the fine-tuning gain from +0.45 to +0.44.
 - Seconds per order are in the result files. They are approximate, since other jobs shared the machine.
 
 One training seed, one model size. No frontier API was compared: that needs a key.
