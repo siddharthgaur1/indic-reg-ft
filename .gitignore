@@ -1,6 +1,13 @@
 # Order text is SEBI's and is not redistributed (same policy as indic-reg-bench).
 data/raw/
 data/processed/
+data/real_check/
+# Model answers on real orders name real people. Only the scores are published.
+eval/results/regex-located/*.jsonl
+# Rebuilt exactly by data/synthetic.py.
+data/synthetic/
+adapters/*
+!adapters/synthetic-0.5b/
 __pycache__/
 *.py[cod]
 .pytest_cache/

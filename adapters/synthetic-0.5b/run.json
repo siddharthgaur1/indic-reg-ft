@@ -1,0 +1,98 @@
+{
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "label_source": "synthetic",
+  "pairs": 600,
+  "dropped_too_long": 0,
+  "steps": 150,
+  "seconds": 1541,
+  "device": "cpu",
+  "config": {
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "seed": 42,
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "dropout": 0.0,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "load_in_4bit": false
+    },
+    "training": {
+      "learning_rate": 0.0003,
+      "num_train_epochs": 1,
+      "per_device_train_batch_size": 2,
+      "gradient_accumulation_steps": 2,
+      "warmup_ratio": 0.05,
+      "max_seq_length": 1024
+    },
+    "data": {
+      "max_chars": 3000
+    }
+  },
+  "loss": [
+    {
+      "step": 10,
+      "loss": 0.1192
+    },
+    {
+      "step": 20,
+      "loss": 0.0185
+    },
+    {
+      "step": 30,
+      "loss": 0.0137
+    },
+    {
+      "step": 40,
+      "loss": 0.1189
+    },
+    {
+      "step": 50,
+      "loss": 0.5434
+    },
+    {
+      "step": 60,
+      "loss": 0.1182
+    },
+    {
+      "step": 70,
+      "loss": 0.0303
+    },
+    {
+      "step": 80,
+      "loss": 0.0082
+    },
+    {
+      "step": 90,
+      "loss": 0.0201
+    },
+    {
+      "step": 100,
+      "loss": 0.009
+    },
+    {
+      "step": 110,
+      "loss": 0.0126
+    },
+    {
+      "step": 120,
+      "loss": 0.0129
+    },
+    {
+      "step": 130,
+      "loss": 0.0112
+    },
+    {
+      "step": 140,
+      "loss": 0.011
+    },
+    {
+      "step": 150,
+      "loss": 0.0145
+    }
+  ]
+}

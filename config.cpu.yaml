@@ -1,0 +1,22 @@
+# CPU run on synthetic orders: plain LoRA (bitsandbytes 4-bit needs a GPU) on the 0.5B model.
+base_model: Qwen/Qwen2.5-0.5B-Instruct
+revision: 7ae557604adf67be50417f59c2c2f167def9a775
+seed: 42
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.0
+  target_modules: [q_proj, v_proj]
+  load_in_4bit: false
+
+training:
+  learning_rate: 3.0e-4
+  num_train_epochs: 1
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 2
+  warmup_ratio: 0.05
+  max_seq_length: 1024
+
+data:
+  max_chars: 3000

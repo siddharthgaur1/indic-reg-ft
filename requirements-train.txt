@@ -1,0 +1,8 @@
+# Training and evaluating a model. bitsandbytes is only used by config.yaml, on a GPU.
+-r requirements.txt
+torch>=2.6
+transformers>=5.0,<6
+peft>=0.18
+accelerate>=1.0
+PyYAML>=6
+bitsandbytes>=0.45; platform_machine == "x86_64" and sys_platform == "linux"
